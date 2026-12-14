@@ -1,0 +1,9 @@
+{
+  "name": "Nodari — Crypto / Research",
+  "short_name": "Nodari",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "description": "Investigación y educación sobre activos digitales, blockchain y seguridad."
+}

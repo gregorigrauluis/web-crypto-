@@ -1,0 +1,20 @@
+CHECKLIST DE PRODUCCIÓN — NODARI CRYPTO
+
+BLOQUEOS ANTES DE PUBLICAR / SOLICITAR ADSENSE
+
+1. Aviso legal: completar nombre legal o denominación, domicilio/establecimiento, email operativo y datos registrales/fiscales que correspondan. No publicar con campos genéricos ni datos inventados.
+2. Privacidad: identificar al responsable; confirmar alojamiento, proveedor de correo, datos tratados, bases jurídicas, finalidades, destinatarios/encargados, transferencias y conservación.
+3. Contacto: definir una dirección de correo real y operativa. Configurar RESEND_API_KEY, CONTACT_TO y CONTACT_FROM con un remitente validado por el proveedor. Probar envío, recepción y respuesta antes de mostrar el canal como activo.
+4. Cookies y almacenamiento: inspeccionar el dominio real en escritorio y móvil. Actualizar política con el inventario real. No instalar analítica ni publicidad antes de configurar el consentimiento aplicable.
+5. CMP/AdSense: antes de servir anuncios personalizados a usuarios del EEE, Reino Unido o Suiza con productos de Google, integrar CMP certificada por Google compatible con IAB TCF. Verificar también la lista vigente de CMPs certificadas.
+6. ads.txt: sustituir solo con el publisher ID real asignado por Google. No publicar el ID de ejemplo.
+7. AdSense: añadir el código oficial solo tras aprobación/configuración; no simular anuncios ni provocar clics. Revisar la experiencia y el valor editorial de todas las URLs.
+8. Mercado: confirmar /api/market y /api/chart en producción. La prueba local de esta entrega no tuvo acceso DNS a proveedores externos.
+9. Seguridad: configurar UPSTASH_REDIS_REST_URL/TOKEN para rate limit compartido, WAF de Vercel, alertas y límites del proveedor.
+10. Identidad editorial: añadir responsable/autores reales, contacto de correcciones y metodología. No inventar credenciales ni revisores.
+
+ESTADO DE ESTE ZIP
+- No contiene claves reales ni ID de AdSense.
+- No contiene script de AdSense ni CMP operativa.
+- El formulario depende de variables de entorno.
+- Datos de mercado dependen de proveedores externos; disponibilidad no verificada desde este entorno.
