@@ -1,0 +1,72 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "public",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "regions": ["fra1"],
+  "functions": {
+    "api/*.js": { "maxDuration": 10 }
+  },
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/pages/bitcoin.html", "destination": "/es/aprender/bitcoin", "permanent": true },
+    { "source": "/pages/ethereum.html", "destination": "/es/aprender/ethereum", "permanent": true },
+    { "source": "/pages/wallets.html", "destination": "/es/aprender/wallets", "permanent": true },
+    { "source": "/pages/stablecoins.html", "destination": "/es/aprender/stablecoins", "permanent": true },
+    { "source": "/pages/defi.html", "destination": "/es/aprender/defi", "permanent": true },
+    { "source": "/pages/tokenomics.html", "destination": "/es/aprender/tokenomics", "permanent": true },
+    { "source": "/pages/como-leer-graficos.html", "destination": "/es/aprender/como-leer-graficos", "permanent": true },
+    { "source": "/pages/como-analizar.html", "destination": "/es/aprender/como-analizar-una-cripto", "permanent": true },
+    { "source": "/pages/riesgo-rentabilidad.html", "destination": "/es/aprender/riesgo-y-rentabilidad", "permanent": true },
+    { "source": "/pages/seguridad.html", "destination": "/es/aprender/seguridad", "permanent": true },
+    { "source": "/pages/mica.html", "destination": "/es/aprender/mica", "permanent": true },
+    { "source": "/pages/crypto-adoption-by-country.html", "destination": "/es/aprender/adopcion-cripto-por-pais", "permanent": true },
+    { "source": "/pages/moneda-bitcoin.html", "destination": "/es/criptomonedas/bitcoin", "permanent": true },
+    { "source": "/pages/moneda-ethereum.html", "destination": "/es/criptomonedas/ethereum", "permanent": true },
+    { "source": "/pages/moneda-solana.html", "destination": "/es/criptomonedas/solana", "permanent": true },
+    { "source": "/pages/moneda-xrp.html", "destination": "/es/criptomonedas/xrp", "permanent": true },
+    { "source": "/pages/moneda-bnb.html", "destination": "/es/criptomonedas/bnb", "permanent": true },
+    { "source": "/pages/moneda-cardano.html", "destination": "/es/criptomonedas/cardano", "permanent": true },
+    { "source": "/pages/sobre-nodari.html", "destination": "/es/sobre-nosotros", "permanent": true },
+    { "source": "/pages/contacto.html", "destination": "/es/contacto", "permanent": true },
+    { "source": "/pages/privacidad.html", "destination": "/es/privacidad", "permanent": true },
+    { "source": "/pages/cookies.html", "destination": "/es/cookies", "permanent": true },
+    { "source": "/pages/terminos.html", "destination": "/es/terminos", "permanent": true },
+    { "source": "/pages/aviso-legal.html", "destination": "/es/aviso-legal", "permanent": true },
+    { "source": "/privacy", "destination": "/privacy-policy", "permanent": true },
+    { "source": "/cookies", "destination": "/cookie-policy", "permanent": true },
+    { "source": "/prices", "destination": "/markets", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "upgrade-insecure-requests; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), usb=(), magnetometer=(), gyroscope=()" },
+        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin-allow-popups" }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/(search-en|search-es)\\.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ]
+}
