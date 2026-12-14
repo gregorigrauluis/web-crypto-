@@ -1,0 +1,27 @@
+{
+  "siteName": "Nodari",
+  "siteUrl": "https://www.nodaricrypto.com",
+  "adsense": {
+    "client": "ca-pub-5143164838210490",
+    "slots": {
+      "inArticle": "",
+      "afterContent": "",
+      "sidebar": ""
+    }
+  },
+  "contactEmail": "contacto@nodaricrypto.com",
+  "owner": {
+    "name": "",
+    "taxId": "",
+    "address": "",
+    "country": "Spain",
+    "countryEs": "España"
+  },
+  "author": {
+    "name": "Nodari Editorial Team",
+    "nameEs": "Equipo editorial de Nodari",
+    "bio": "",
+    "bioEs": ""
+  },
+  "foundingYear": 2026
+}

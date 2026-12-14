@@ -1,0 +1,52 @@
+---
+{"title":"What Is DeFi? Decentralised Finance Explained","h1":"DeFi explained: decentralised finance without the hype","nav":"DeFi explained","kicker":"Concepts","lead":"How decentralised exchanges, lending protocols and liquidity pools work, where the yield comes from, and the risks that have cost users billions.","description":"What is DeFi? How decentralised exchanges, lending and liquidity pools work, where the yield comes from, and the risks: hacks, liquidations and more.","card":"DEXs, lending and liquidity pools — and where the risks hide.","layout":"article","section":"learn","icon":"layers","order":6,"alt":"/es/aprender/defi","published":"2026-12-14","updated":"2026-12-14","related":["/learn/what-is-ethereum","/learn/stablecoins","/learn/crypto-security"]}
+---
+<div class="tldr"><strong>Key takeaways</strong><ul>
+<li>DeFi means financial services run by smart contracts instead of banks or brokers.</li>
+<li>Core building blocks: decentralised exchanges, lending markets, stablecoins and staking.</li>
+<li>Yield always comes from somewhere — trading fees, borrowers or token incentives. If you can't find the source, you may be the source.</li>
+<li>Risks include smart-contract hacks, liquidations, oracle failures and scams.</li>
+</ul></div>
+<h2>What makes finance "decentralised"</h2>
+<p>In traditional finance, a bank holds your deposits, decides who gets a loan and keeps the records. In decentralised finance (DeFi), those functions are performed by <strong>smart contracts</strong> on public blockchains such as Ethereum, Solana and their layer 2 networks. You interact with them from your own wallet, there is no account to open, and the rules are visible in the code. Anyone with an internet connection can use them, at any time.</p>
+<p>That openness is powerful, but it also means there is usually nobody to call if something goes wrong, no deposit insurance and, in many cases, no recourse.</p>
+<h2>Decentralised exchanges (DEXs)</h2>
+<p>A DEX lets you swap one token for another directly from your wallet. Instead of matching buyers and sellers in an order book, most DEXs use <strong>automated market makers</strong>: pools of two tokens supplied by users, with a formula that sets the price according to the ratio between them. Buying a token from the pool makes it scarcer in the pool and therefore pricier. Large trades in small pools move the price a lot — this is <strong>slippage</strong>, and your wallet asks you to set a maximum.</p>
+<h2>Liquidity pools and impermanent loss</h2>
+<p>People who deposit tokens into a pool are <strong>liquidity providers</strong> and earn a share of the trading fees. The catch is <strong>impermanent loss</strong>: when the prices of the two tokens diverge, the pool automatically sells the rising token and buys the falling one, so you end up with less value than if you had simply held both. If fees don't make up the difference, providing liquidity loses money compared with holding.</p>
+<h2>Lending and borrowing</h2>
+<p>Lending protocols let users deposit assets to earn interest and borrow against them. Loans are <strong>over-collateralised</strong>: to borrow $1,000 of stablecoins you might need to deposit $1,500 of ETH. Interest rates move with supply and demand. If the value of your collateral falls below a threshold, the protocol <strong>liquidates</strong> part of it automatically, with a penalty. During sharp market falls, waves of liquidations can push prices down further.</p>
+<p>These protocols depend on <strong>oracles</strong> — services that feed external prices into smart contracts, such as <a href="/coins/chainlink">Chainlink</a>. A wrong or manipulated price can trigger unfair liquidations or let attackers borrow against inflated collateral.</p>
+<h2>Where does DeFi yield come from?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Source</th><th>Example</th><th>Sustainable?</th></tr></thead>
+<tbody>
+<tr><td>Trading fees</td><td>Providing liquidity to a busy DEX pool</td><td>Yes, but varies with volume and impermanent loss</td></tr>
+<tr><td>Borrower interest</td><td>Lending stablecoins in a lending market</td><td>Yes, rises and falls with demand for loans</td></tr>
+<tr><td>Staking rewards</td><td>Liquid staking of ETH or SOL</td><td>Yes, paid by the network's issuance and fees</td></tr>
+<tr><td>Token incentives</td><td>Rewards paid in a protocol's own new token</td><td>Often not — depends on the token keeping its value</td></tr>
+</tbody></table></div>
+<p>Very high yields usually mean very high risk: small, unaudited protocols, leverage, or rewards in a token that may collapse. The bankruptcies of several centralised "earn" platforms in 2022 showed that yield products can fail completely.</p>
+<h2>The main risks</h2>
+<ul>
+<li><strong>Smart-contract exploits:</strong> bugs in code have been exploited for losses running into billions of dollars over the years. Audits reduce but don't remove this risk.</li>
+<li><strong>Bridge hacks:</strong> moving assets between blockchains through bridges has been one of the most exploited parts of DeFi.</li>
+<li><strong>Rug pulls and fake tokens:</strong> developers can abandon a project and drain its funds, or scammers can create tokens with the same name as real ones.</li>
+<li><strong>Malicious approvals:</strong> signing a transaction on a phishing site can give someone permission to drain your tokens. See our <a href="/learn/crypto-security">security guide</a>.</li>
+<li><strong>Governance and admin keys:</strong> some "decentralised" protocols can be changed or paused by a small group.</li>
+<li><strong>Regulation and taxes:</strong> every swap may be a taxable event in your country.</li>
+</ul>
+<h2>Getting started carefully</h2>
+<ol>
+<li>Learn how wallets work first (<a href="/learn/crypto-wallets">crypto wallets explained</a>).</li>
+<li>Use a separate wallet with a small amount for experimenting.</li>
+<li>Stick to long-running, widely used protocols, and reach them by typing the address yourself or from bookmarks — never through ads or links in messages.</li>
+<li>Check what you are signing and revoke approvals you no longer need.</li>
+<li>Check gas costs first: on Ethereum's main chain, fees can exceed the yield on small amounts. Our <a href="/tools/ethereum-gas-tracker">gas tracker</a> helps.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is TVL?</summary><p>Total value locked: the value of assets deposited in a protocol's smart contracts. It is a rough indicator of size, but it can be inflated by the same assets being counted in several protocols.</p></details>
+<details><summary>Is DeFi legal?</summary><p>Using DeFi is legal in most countries, but rules for front-ends, tokens and taxes are evolving. Some interfaces restrict access from certain jurisdictions.</p></details>
+<details><summary>Can I lose more than I deposit?</summary><p>On standard lending protocols your loss is generally limited to your collateral, but leverage can make that loss happen very fast.</p></details>
+</div>

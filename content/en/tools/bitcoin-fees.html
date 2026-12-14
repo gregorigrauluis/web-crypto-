@@ -1,0 +1,32 @@
+---
+{"title": "Bitcoin Fee Estimator: Live sat/vB and USD Cost", "h1": "Bitcoin transaction fee estimator", "nav": "Bitcoin fees", "lead": "Live recommended Bitcoin network fees in sat/vB for fast, 30-minute, 1-hour and low-priority confirmation, with the approximate cost of a typical transaction.", "description": "Live Bitcoin fee estimator: recommended sat/vB rates, cost of a typical transaction in USD, EUR or GBP, mempool size and next difficulty adjustment.", "card": "Recommended sat/vB fees and the cost of a typical transaction.", "layout": "tool", "tool": "btcfees", "section": "tools", "icon": "bitcoin", "order": 6, "alt": "/es/herramientas/comisiones-bitcoin", "updated": "2026-12-14"}
+---
+<h2>How Bitcoin fees work</h2>
+<p>Bitcoin blocks have limited space. When you send bitcoin, your transaction waits in the <strong>mempool</strong> — the queue of unconfirmed transactions — until a miner includes it in a block. Miners prioritise the transactions that pay the most per unit of space, so the fee you pay is a bid for that space.</p>
+<p>Fees are measured in <strong>satoshis per virtual byte (sat/vB)</strong>. The total fee is the fee rate multiplied by the size of your transaction:</p>
+<p><code>fee in sats = fee rate (sat/vB) × transaction size (vB)</code></p>
+<p>The amount of bitcoin you send does not matter; what matters is how much data the transaction takes up. A simple payment from a modern SegWit wallet with one input and two outputs is about <strong>141 vB</strong>, which is the size we use to estimate the cost in your currency. A transaction that spends many small coins (inputs) can be several times larger and cost several times more.</p>
+<h2>Choosing a fee level</h2>
+<ul>
+<li><strong>Next block:</strong> for urgent payments, such as depositing to an exchange during a fast market.</li>
+<li><strong>~30 minutes and ~1 hour:</strong> a good balance for most everyday payments.</li>
+<li><strong>Economy:</strong> for transfers that can wait, such as moving coins to cold storage. When the mempool is busy, low-fee transactions can wait hours or even days.</li>
+</ul>
+<p>Recommendations come from mempool.space, which simulates the next blocks from the current queue. They are estimates: a burst of new transactions can push fees up within minutes.</p>
+<h2>How to pay less</h2>
+<ol>
+<li><strong>Use a wallet that lets you set the fee</strong> and supports SegWit or Taproot addresses (starting with bc1), which are cheaper to spend.</li>
+<li><strong>Send when the network is quiet.</strong> Weekends and late hours in the US and Europe are often cheaper.</li>
+<li><strong>Consolidate small coins when fees are low</strong> so future transactions need fewer inputs.</li>
+<li><strong>Batch payments</strong> to several recipients into one transaction if your wallet supports it.</li>
+<li><strong>Know the escape hatches:</strong> Replace-by-Fee (RBF) lets you bump the fee of a stuck transaction, and Child-Pays-for-Parent (CPFP) lets the recipient speed it up.</li>
+</ol>
+<p>Exchanges usually charge a flat withdrawal fee instead of the live network fee. Compare it with the estimate on this page before you withdraw — and see our <a href="/learn/crypto-wallets">guide to crypto wallets</a> for why holding your own keys matters.</p>
+<h2>Network health at a glance</h2>
+<p>Below the fee cards you can see the number of unconfirmed transactions, the mempool size, the latest block height and the estimated network hashrate. The <strong>difficulty adjustment</strong> happens every 2,016 blocks (about two weeks) and recalibrates mining difficulty so that blocks keep arriving roughly every ten minutes.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is the minimum fee?</summary><p>Most nodes relay transactions paying at least about 1 sat/vB, and some now accept lower rates. During busy periods, very low-fee transactions may not confirm for a long time and can drop out of the mempool.</p></details>
+<details><summary>Why did my wallet charge more than this estimate?</summary><p>Your transaction may be larger than 141 vB, your wallet may add a safety margin, or fees may have changed since you sent it.</p></details>
+<details><summary>What about the Lightning Network?</summary><p>Lightning payments happen off-chain and usually cost a tiny fraction of on-chain fees, but opening and closing channels requires normal on-chain transactions.</p></details>
+</div>

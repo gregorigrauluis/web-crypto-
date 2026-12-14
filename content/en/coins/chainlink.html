@@ -1,0 +1,42 @@
+---
+{"title": "Chainlink Price Today (LINK): Live Chart, Market Cap & Guide", "h1": "Chainlink (LINK) price", "nav": "Chainlink (LINK)", "description": "Live Chainlink price in USD, EUR or GBP with real-time chart, market cap and supply, plus a clear guide to oracles, CCIP, LINK staking and the main risks.", "layout": "coin", "section": "coins", "coin": "chainlink", "icon": "link", "order": 8, "updated": "2026-12-14"}
+---
+<div class="tldr"><strong>Chainlink in brief</strong><p>Chainlink is a decentralised oracle network: it delivers external data such as asset prices to smart contracts and connects different blockchains. LINK is the token used to pay node operators and to stake as a guarantee of good behaviour.</p></div>
+<figure class="fig"><figcaption>Key facts</figcaption><div class="stats"><div><strong>2017</strong><span>token launch</span></div><div><strong>2019</strong><span>mainnet launch</span></div><div><strong>1 billion</strong><span>total LINK supply</span></div><div><strong>Multi-chain</strong><span>runs on dozens of blockchains</span></div></div></figure>
+<h2>What Chainlink is</h2>
+<p>Blockchains can't access information from the outside world by themselves. A lending protocol needs to know the price of ETH to decide whether a loan is safely collateralised; an insurance contract may need weather data. Services that supply this information are called <strong>oracles</strong>. If an oracle is wrong or manipulated, every contract that depends on it can fail — the so-called oracle problem.</p>
+<p>Chainlink, co-founded by Sergey Nazarov and Steve Ellis, tackles this by having many independent node operators fetch data from multiple sources and aggregate it on-chain. Its <strong>Data Feeds</strong> are used by many of the largest DeFi protocols to price collateral.</p>
+<h2>Main services</h2>
+<ul>
+<li><strong>Data Feeds and Data Streams:</strong> price and market data for smart contracts.</li>
+<li><strong>CCIP (Cross-Chain Interoperability Protocol):</strong> sends tokens and messages between blockchains, launched in 2023.</li>
+<li><strong>Proof of Reserve:</strong> checks that tokens backed by off-chain assets, such as wrapped coins or stablecoins, are actually backed.</li>
+<li><strong>VRF:</strong> verifiable random numbers for games and lotteries.</li>
+<li><strong>Automation and Functions:</strong> trigger contracts on a schedule or connect them to external APIs.</li>
+</ul>
+<p>Chainlink has also worked with banks and market infrastructure providers, including Swift, on experiments connecting traditional finance to blockchains.</p>
+<h2>LINK and staking</h2>
+<p>LINK is an ERC-677 token on Ethereum (an extension of the ERC-20 standard) that is also available on other chains. Node operators are paid in LINK for their services, and the Chainlink staking programme lets holders and node operators lock LINK as a security guarantee in exchange for rewards. The total supply is fixed at 1 billion LINK; a significant share is held by the Chainlink team and released over time, so compare circulating and total supply above.</p>
+<h2>How oracle data reaches a smart contract</h2>
+<ol class="flow">
+<li><b>Sources</b><span>Premium data providers and exchanges publish prices.</span></li>
+<li><b>Nodes</b><span>Independent node operators fetch the data from several sources.</span></li>
+<li><b>Aggregation</b><span>Answers are combined so that outliers can't move the result.</span></li>
+<li><b>On-chain update</b><span>The feed updates when the price moves past a threshold or a heartbeat expires.</span></li>
+<li><b>Contract</b><span>A lending or derivatives protocol reads the latest value.</span></li>
+</ol>
+<p>Two parameters matter for anyone building on a feed: the <strong>deviation threshold</strong> (how much the price must move before an update is triggered) and the <strong>heartbeat</strong> (the maximum time between updates). They are a trade-off between freshness and cost, and they are published for every feed, so developers can check whether a feed is suitable for their use.</p>
+<h2>Main risks</h2>
+<ul>
+<li><strong>Value capture:</strong> the link between how much Chainlink's services are used and demand for the LINK token is debated, since some payments are made in other assets and converted.</li>
+<li><strong>Supply releases:</strong> tokens unlocked from the non-circulating supply can add selling pressure.</li>
+<li><strong>Competition</strong> from other oracle networks and cross-chain protocols.</li>
+<li><strong>Systemic dependence:</strong> because so much of DeFi relies on Chainlink, a serious failure would have wide consequences.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Is Chainlink a blockchain?</summary><p>No. It is a network of oracle nodes that works across many blockchains, such as Ethereum, Arbitrum, Base, Avalanche and BNB Chain.</p></details>
+<details><summary>Which wallet do I need for LINK?</summary><p>Any wallet that supports Ethereum tokens, as long as you use the correct network when sending.</p></details>
+<details><summary>What does "oracle manipulation" mean?</summary><p>Feeding a protocol a false price to profit from it, for example by borrowing too much against overvalued collateral. Aggregating many sources makes this harder.</p></details>
+</div>
+<p class="source-line">Sources: chain.link documentation, Chainlink 2.0 white paper. Market data: CoinGecko, Binance, Coinbase.</p>

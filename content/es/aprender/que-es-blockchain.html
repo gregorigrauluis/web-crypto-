@@ -1,0 +1,66 @@
+---
+{
+ "title": "Qué es una blockchain y cómo funciona, explicado fácil",
+ "h1": "Qué es una blockchain y cómo funciona, explicado fácil",
+ "nav": "Qué es una blockchain",
+ "kicker": "Conceptos básicos",
+ "lead": "Bloques, hashes, nodos y consenso: las ideas que hay detrás de toda criptomoneda, explicadas sin matemáticas ni jerga.",
+ "description": "Qué es una blockchain y cómo funciona: bloques, hashes, nodos, prueba de trabajo frente a prueba de participación, cadenas públicas y privadas y sus límites.",
+ "card": "Bloques, hashes, nodos y consenso sin matemáticas.",
+ "layout": "article",
+ "section": "learn",
+ "icon": "cube",
+ "featured": true,
+ "order": 3,
+ "alt": "/learn/what-is-blockchain",
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "related": [
+  "/es/aprender/bitcoin",
+  "/es/aprender/ethereum",
+  "/es/aprender/wallets"
+ ]
+}
+---
+<div class="tldr"><strong>Ideas clave</strong><ul>
+<li>Una blockchain es un registro compartido, copiado en muchos ordenadores y organizado en bloques enlazados.</li>
+<li>Los hashes criptográficos hacen que cualquier manipulación del pasado sea evidente; las reglas de consenso deciden qué se añade.</li>
+<li>Las blockchains públicas permiten participar y verificar a cualquiera; las privadas las controla una organización.</li>
+<li>Son muy buenas para acordar la propiedad digital sin intermediarios y poco adecuadas para muchas otras cosas.</li>
+</ul></div>
+<h2>El problema que resuelve una blockchain</h2>
+<p>La información digital es fácil de copiar. Eso es estupendo para fotos o música, pero un problema para el dinero: si pudiera copiar una moneda digital, podría gastarla dos veces. La solución tradicional es un intermediario de confianza —un banco o una empresa de pagos— que guarda el registro maestro de quién posee qué. Una blockchain resuelve ese mismo problema del «doble gasto» de otra manera: en lugar de un registro maestro, miles de participantes guardan copias idénticas y siguen reglas comunes para ponerse de acuerdo en cada cambio.</p>
+<h2>Bloques, hashes y la cadena</h2>
+<p>Las transacciones se agrupan en <strong>bloques</strong>. Cada bloque contiene el <strong>hash</strong> del anterior. Un hash es una huella digital corta de unos datos: cambia una sola coma de la entrada y la huella cambia por completo. Como cada bloque incluye la huella del bloque previo, los bloques forman una cadena. Alterar una transacción antigua cambiaría el hash de ese bloque, lo que rompería el enlace con el siguiente, y con el siguiente, hasta el presente. Todo el mundo lo notaría al instante.</p>
+<ol class="flow">
+<li><b>Transacciones</b><span>Los usuarios las firman y las difunden.</span></li>
+<li><b>Bloque</b><span>Un productor las agrupa junto al hash del bloque anterior.</span></li>
+<li><b>Consenso</b><span>La red comprueba que el bloque cumple las reglas.</span></li>
+<li><b>Cadena</b><span>Se añade el bloque y cada nodo actualiza su copia.</span></li>
+</ol>
+<h2>Nodos: cada uno guarda una copia</h2>
+<p>Un <strong>nodo</strong> es un ordenador que ejecuta el software de la blockchain. Los nodos completos descargan cada bloque y comprueban por su cuenta cada transacción: firmas válidas, ningún doble gasto, emisión correcta. Si un minero o validador produce un bloque inválido, los nodos simplemente lo rechazan. Esa es la idea clave: no tienes que confiar en quien produce los bloques, porque tú (o cualquiera) puedes verificar su trabajo.</p>
+<h2>Consenso: ¿quién añade el siguiente bloque?</h2>
+<p>Alguien tiene que decidir el orden de las transacciones. Las blockchains usan un <strong>mecanismo de consenso</strong> para elegir quién produce el siguiente bloque de forma difícil de manipular:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Prueba de trabajo</th><th>Prueba de participación</th></tr></thead>
+<tbody>
+<tr><td>Quién produce bloques</td><td>Mineros que compiten con potencia de cálculo</td><td>Validadores elegidos según lo que tienen en juego</td></tr>
+<tr><td>Coste de hacer trampa</td><td>Hardware y electricidad</td><td>Perder las monedas depositadas («slashing»)</td></tr>
+<tr><td>Consumo de energía</td><td>Alto</td><td>Bajo</td></tr>
+<tr><td>Ejemplos</td><td>Bitcoin, Dogecoin, Litecoin</td><td>Ethereum, Solana, Cardano</td></tr>
+</tbody></table></div>
+<p>Ambos diseños buscan lo mismo: que seguir las reglas sea más rentable que atacar la red.</p>
+<h2>Blockchains públicas y privadas</h2>
+<p>Las blockchains <strong>públicas</strong> (sin permisos), como Bitcoin y Ethereum, permiten a cualquiera leer el registro, enviar transacciones y ejecutar un nodo. Los registros <strong>privados</strong> o con permisos limitan la participación a miembros autorizados, a menudo empresas de un consorcio. Pueden ser más rápidos y mantener la confidencialidad, pero dependen de la confianza en esos miembros, lo que elimina buena parte de lo que hace especiales a las públicas.</p>
+<h2>Para qué sirven y para qué no</h2>
+<p>Las blockchains brillan cuando varias partes que no confían plenamente entre sí necesitan un registro compartido y a prueba de manipulaciones de la propiedad digital: dinero, tokens, liquidación entre instituciones o la prueba de que un documento existía en un momento dado. Las plataformas de contratos inteligentes añaden reglas programables, lo que hace posibles las stablecoins y las finanzas descentralizadas.</p>
+<p>Encajan mal en muchas tareas que se venden como «soluciones blockchain». Las cadenas públicas son lentas y caras comparadas con una base de datos normal, todos los datos son visibles para cualquiera y una blockchain no puede verificar que la información del mundo real sea cierta: un registro de la cadena de suministro solo es tan fiable como quien lo introdujo. Además, los errores son difíciles de deshacer por diseño. Una prueba útil: si una sola parte de confianza pudiera gestionar el sistema, normalmente es mejor una base de datos convencional.</p>
+<h2>Por qué importa si inviertes en cripto</h2>
+<p>Entender lo básico te ayuda a hacer mejores preguntas sobre cualquier proyecto: ¿cuántos nodos y validadores independientes hay? ¿Quién puede cambiar las reglas? ¿Qué pasa si desaparece la empresa principal? ¿Hace falta realmente una «blockchain»? Nuestra guía para <a href="/es/aprender/como-analizar-una-cripto">analizar una criptomoneda</a> convierte estas preguntas en una lista de comprobación.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Se puede modificar una blockchain?</summary><p>Los bloques más recientes pueden reemplazarse ocasionalmente durante el funcionamiento normal (una «reorganización»), y en teoría una mayoría de productores de bloques podría reescribir la historia reciente. Cambiar la historia antigua de una gran blockchain pública es prácticamente imposible.</p></details>
+<details><summary>¿Blockchain y criptomoneda son lo mismo?</summary><p>No. Las criptomonedas funcionan sobre blockchains, y las públicas suelen necesitar una moneda propia para recompensar a quienes producen bloques, pero la tecnología del registro y el activo son cosas distintas.</p></details>
+<details><summary>¿Dónde se guarda una blockchain?</summary><p>En cada nodo completo que la ejecuta, repartidos por todo el mundo. No hay un servidor central.</p></details>
+</div>

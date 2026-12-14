@@ -1,0 +1,34 @@
+---
+{"title":"Ethereum Gas Tracker: Live Gwei and Transaction Costs","h1":"Ethereum gas tracker","nav":"ETH gas tracker","lead":"Live Ethereum gas prices in gwei — low, average and high priority — with the estimated cost of a transfer, a token transfer, a swap and an NFT purchase in your currency.","description":"Live Ethereum gas tracker: base fee and priority fees in gwei, plus the cost of ETH transfers, token transfers, swaps and NFT sales in your currency.","card":"Live gwei prices and the real cost of common transactions.","layout":"tool","tool":"gas","section":"tools","icon":"fire","order":7,"alt":"/es/herramientas/gas-ethereum","updated":"2026-12-14"}
+---
+<h2>What gas is</h2>
+<p>Every action on Ethereum — sending ETH, transferring a token, swapping on a decentralised exchange — uses computing resources measured in <strong>gas units</strong>. A plain ETH transfer uses exactly 21,000 gas; a token swap might use 150,000 or more, because it runs more code. You pay for each unit of gas in ETH, and the price per unit is quoted in <strong>gwei</strong> (one billionth of an ETH).</p>
+<p><code>fee = gas used × (base fee + priority fee)</code></p>
+<h2>Base fee and priority fee</h2>
+<p>Since the London upgrade (EIP-1559), each block has a <strong>base fee</strong> set by the protocol. It rises automatically when blocks are more than half full and falls when they are less than half full, by up to 12.5% per block. The base fee is burned, removing that ETH from circulation.</p>
+<p>On top of that, you add a <strong>priority fee</strong> (or "tip") that goes to the validator who includes your transaction. The low, average and high values on this page are the 10th, 50th and 90th percentile tips paid in the last 20 blocks, added to the current base fee. They are read directly from the Ethereum network through public RPC nodes and refresh every 15 seconds.</p>
+<h2>Typical gas usage</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Action</th><th>Approximate gas</th></tr></thead>
+<tbody>
+<tr><td>ETH transfer</td><td>21,000</td></tr>
+<tr><td>ERC-20 token transfer (e.g. USDC)</td><td>~65,000</td></tr>
+<tr><td>Token approval</td><td>~46,000</td></tr>
+<tr><td>Swap on a decentralised exchange</td><td>~150,000–200,000</td></tr>
+<tr><td>NFT sale on a marketplace</td><td>~200,000</td></tr>
+</tbody></table></div>
+<p>The cost table on this page multiplies these typical amounts by live gas prices and the live ETH price. Your wallet's estimate for a specific transaction is more precise, because it simulates the exact contract call.</p>
+<h2>How to save on gas</h2>
+<ul>
+<li><strong>Time your transactions.</strong> Gas is usually lower on weekends and outside US and European business hours.</li>
+<li><strong>Use a layer 2 network.</strong> Rollups such as Arbitrum, Optimism and Base inherit Ethereum's security and usually cost a few cents per transaction.</li>
+<li><strong>Don't overpay the tip.</strong> Outside busy periods, the "low" priority fee normally confirms within a few blocks.</li>
+<li><strong>Avoid failed transactions.</strong> A transaction that fails still consumes gas. Double-check slippage settings and token approvals.</li>
+</ul>
+<p>New to Ethereum? Start with our guide <a href="/learn/what-is-ethereum">What is Ethereum?</a></p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Why are gas fees so different from a few years ago?</summary><p>Much of Ethereum's activity has moved to layer 2 networks, and upgrades such as Dencun made those networks cheaper. As a result, mainnet gas prices are often far below the peaks seen in 2021, though they still spike during busy events.</p></details>
+<details><summary>What is the gas limit?</summary><p>It is the maximum gas you allow a transaction to use. Unused gas is not charged, so wallets set it slightly above their estimate.</p></details>
+<details><summary>Do these numbers apply to layer 2 networks?</summary><p>No. This tracker shows Ethereum mainnet only. Layer 2 networks have their own, much lower, fee markets.</p></details>
+</div>

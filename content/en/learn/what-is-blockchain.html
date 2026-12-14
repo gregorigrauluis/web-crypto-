@@ -1,0 +1,45 @@
+---
+{"title":"What Is a Blockchain? How It Works, Simply Explained","h1":"What is a blockchain? How it works, simply explained","nav":"What is a blockchain?","kicker":"Basics","lead":"Blocks, hashes, nodes and consensus — the ideas behind every cryptocurrency, explained without maths or jargon.","description":"What is a blockchain? Blocks, hashes, nodes, proof of work vs proof of stake, public vs private chains and their real limits, explained simply.","card":"Blocks, hashes, nodes and consensus without the maths.","layout":"article","section":"learn","icon":"cube","featured":true,"order":3,"published":"2026-12-14","updated":"2026-12-14","related":["/learn/what-is-bitcoin","/learn/what-is-ethereum","/learn/crypto-wallets"],"alt":"/es/aprender/que-es-blockchain"}
+---
+<div class="tldr"><strong>Key takeaways</strong><ul>
+<li>A blockchain is a shared ledger copied across many computers, organised in linked blocks.</li>
+<li>Cryptographic hashes make past records tamper-evident; consensus rules decide what gets added.</li>
+<li>Public blockchains let anyone participate and verify; private ones are controlled by an organisation.</li>
+<li>Blockchains are good at agreeing on digital ownership without a middleman — and poor at many other things.</li>
+</ul></div>
+<h2>The problem a blockchain solves</h2>
+<p>Digital information is easy to copy. That is great for photos and music, but a problem for money: if I could copy a digital coin, I could spend it twice. Traditionally, the solution is a trusted intermediary — a bank or payment company — that keeps the master record of who owns what. A blockchain solves the same "double-spending" problem differently: instead of one master record, thousands of participants keep identical copies and follow shared rules to agree on every change.</p>
+<h2>Blocks, hashes and the chain</h2>
+<p>Transactions are bundled into <strong>blocks</strong>. Each block contains a <strong>hash</strong> of the previous one. A hash is a short digital fingerprint of data: change a single comma in the input and the fingerprint changes completely. Because each block includes the fingerprint of the block before it, the blocks form a chain. Altering an old transaction would change that block's hash, which would break the link to the next block, and the next, all the way to the present. Everyone would notice immediately.</p>
+<ol class="flow">
+<li><b>Transactions</b><span>Users sign and broadcast transactions.</span></li>
+<li><b>Block</b><span>A producer bundles them with the previous block's hash.</span></li>
+<li><b>Consensus</b><span>The network agrees the block follows the rules.</span></li>
+<li><b>Chain</b><span>The block is appended; every node updates its copy.</span></li>
+</ol>
+<h2>Nodes: everyone keeps a copy</h2>
+<p>A <strong>node</strong> is a computer running the blockchain's software. Full nodes download every block and independently check every transaction against the rules — valid signatures, no double spending, correct issuance. If a miner or validator produces an invalid block, nodes simply reject it. This is the key idea: you don't have to trust the people producing blocks, because you (or anyone) can verify their work.</p>
+<h2>Consensus: who adds the next block?</h2>
+<p>Someone has to decide the order of transactions. Blockchains use a <strong>consensus mechanism</strong> to pick who produces the next block in a way that is hard to cheat:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Proof of work</th><th>Proof of stake</th></tr></thead>
+<tbody>
+<tr><td>Who produces blocks</td><td>Miners competing with computing power</td><td>Validators chosen in proportion to their stake</td></tr>
+<tr><td>Cost of cheating</td><td>Hardware and electricity</td><td>Losing staked coins ("slashing")</td></tr>
+<tr><td>Energy use</td><td>High</td><td>Low</td></tr>
+<tr><td>Examples</td><td>Bitcoin, Dogecoin, Litecoin</td><td>Ethereum, Solana, Cardano</td></tr>
+</tbody></table></div>
+<p>Both designs aim for the same thing: making it more profitable to follow the rules than to attack the network.</p>
+<h2>Public and private blockchains</h2>
+<p><strong>Public</strong> (permissionless) blockchains such as Bitcoin and Ethereum let anyone read the ledger, send transactions and run a node. <strong>Private</strong> or permissioned ledgers restrict participation to approved members, often companies in a consortium. They can be faster and keep data confidential, but they rely on trust in those members — which removes much of what makes public blockchains distinctive.</p>
+<h2>What blockchains are good — and bad — at</h2>
+<p>Blockchains shine when several parties who don't fully trust each other need a shared, tamper-evident record of digital ownership: money, tokens, settlement between institutions, or proof that a document existed at a certain time. Smart-contract platforms add programmable rules, enabling stablecoins and decentralised finance.</p>
+<p>They are poorly suited to many tasks marketed as "blockchain solutions". Public chains are slow and expensive compared with a normal database, all data is visible to everyone, and a blockchain can't verify that information coming from the real world is true — a supply-chain record is only as reliable as the person who typed it in. Mistakes are hard to undo by design. A useful test: if a single trusted party could run the system, a regular database is usually better.</p>
+<h2>Why this matters for crypto investors</h2>
+<p>Understanding the basics helps you ask better questions about any project: How many independent nodes and validators are there? Who can change the rules? What happens if the main company disappears? Is the "blockchain" actually needed? Our guide to <a href="/learn/how-to-research-a-cryptocurrency">researching a cryptocurrency</a> turns these questions into a checklist.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Can a blockchain be changed?</summary><p>Recent blocks can occasionally be replaced during normal operation (a "reorg"), and a majority of block producers could in theory rewrite recent history. Changing deep history on a large public blockchain is practically impossible.</p></details>
+<details><summary>Is a blockchain the same as cryptocurrency?</summary><p>No. Cryptocurrencies run on blockchains, and public blockchains usually need a native coin to reward block producers, but the ledger technology and the asset are different things.</p></details>
+<details><summary>Where is a blockchain stored?</summary><p>On every full node that runs it, around the world. There is no central server.</p></details>
+</div>

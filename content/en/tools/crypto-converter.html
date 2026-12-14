@@ -1,0 +1,42 @@
+---
+{"title": "Crypto Converter: BTC, ETH & 100 Coins to USD, EUR, GBP", "h1": "Crypto converter", "nav": "Crypto converter", "lead": "Convert any of the top 100 cryptocurrencies to US dollars, euros, pounds and seven other currencies — or to each other — at live market prices.", "description": "Free live crypto converter: convert Bitcoin, Ethereum, Solana, XRP and 100 coins to USD, EUR, GBP, CAD, AUD and more, or crypto to crypto, in real time.", "card": "Live rates for 100 coins and 10 fiat currencies, including crypto-to-crypto.", "layout": "tool", "tool": "converter", "section": "tools", "icon": "swap", "order": 1, "alt": "/es/herramientas/conversor-cripto", "updated": "2026-12-14"}
+---
+<h2>How to use the converter</h2>
+<ol>
+<li>Type the amount you want to convert. Decimals are fine — 0.0025 BTC works just as well as 1 BTC.</li>
+<li>Choose what you are converting <em>from</em>: any of the 100 largest crypto-assets or a fiat currency.</li>
+<li>Choose what you are converting <em>to</em>. The result updates instantly and keeps updating as live prices move.</li>
+<li>Use the swap button to reverse the direction, for example to see how much ETH €500 buys.</li>
+</ol>
+<p>The line under the result shows the unit rate in both directions, which is handy when you compare quotes from different platforms.</p>
+<h2>Where the rates come from</h2>
+<p>Every conversion goes through the US dollar. Crypto prices are the latest values from our market feed — an aggregate of hundreds of exchanges from CoinGecko, refreshed every minute, with live ticks from Binance or Coinbase on top. Fiat currencies use daily reference rates. So a conversion from bitcoin to pounds is calculated as:</p>
+<p><code>amount × BTC price in USD ÷ USD value of one GBP</code></p>
+<p>Crypto-to-crypto conversions work the same way: 1 ETH in BTC is the ETH price in dollars divided by the BTC price in dollars. This is a cross rate. An exchange that lists a direct ETH/BTC pair may quote a slightly different number at any instant.</p>
+<h2>Why your exchange shows a different price</h2>
+<p>The converter shows a mid-market reference value. The amount you actually receive on a platform is usually lower, for several reasons:</p>
+<ul>
+<li><strong>Spread:</strong> the gap between the best buy and sell prices. It is tiny for bitcoin on large exchanges and can be several percent for small tokens.</li>
+<li><strong>Fees:</strong> trading fees, card fees and withdrawal fees are added on top. "Zero-fee" apps often charge through a wider spread instead.</li>
+<li><strong>Slippage:</strong> large orders eat through several price levels of the order book.</li>
+<li><strong>Currency conversion:</strong> buying in pounds or euros on a platform that settles in dollars adds an FX margin.</li>
+<li><strong>Timing:</strong> crypto trades 24/7, so a few seconds can matter in a fast market.</li>
+</ul>
+<p>Our <a href="/tools/profit-calculator">profit calculator</a> lets you add buy and sell fees to see how much they change the result.</p>
+<h2>Units worth knowing</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Unit</th><th>Equals</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td>1 satoshi (sat)</td><td>0.00000001 BTC</td><td>Bitcoin amounts and fees (sat/vB)</td></tr>
+<tr><td>1 gwei</td><td>0.000000001 ETH</td><td>Ethereum gas prices</td></tr>
+<tr><td>1 wei</td><td>10<sup>−18</sup> ETH</td><td>Smart-contract accounting</td></tr>
+<tr><td>1 lamport</td><td>0.000000001 SOL</td><td>Solana fees</td></tr>
+<tr><td>1 drop</td><td>0.000001 XRP</td><td>XRP Ledger fees</td></tr>
+</tbody></table></div>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>How often are the rates updated?</summary><p>Reference prices refresh every 60 seconds. For coins traded on Binance or Coinbase, the price also updates tick by tick while the page is open. Fiat exchange rates are daily reference rates.</p></details>
+<details><summary>Is a stablecoin always worth exactly one dollar?</summary><p>No. USDT, USDC and similar tokens aim to trade at $1 and usually stay within a fraction of a cent, but they have traded below their peg during market stress. The converter shows the actual market price, not an assumed $1.00.</p></details>
+<details><summary>Can I use this rate for my taxes?</summary><p>Tax authorities often require a specific rate source or the actual price you transacted at. Use your exchange's records or the rate your tax authority accepts; this tool is for reference only.</p></details>
+<details><summary>Why is my currency missing?</summary><p>We currently support USD, EUR, GBP, CAD, AUD, CHF, JPY, MXN, BRL and INR. You can change the display currency for the whole site with the selector in the header.</p></details>
+</div>

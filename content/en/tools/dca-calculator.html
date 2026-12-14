@@ -1,0 +1,28 @@
+---
+{"title":"Crypto DCA Calculator: Backtest With Real Prices","h1":"Crypto DCA calculator","nav":"DCA calculator","lead":"See what investing a fixed amount every day, week or month in Bitcoin, Ethereum or ten other coins would have returned, using real daily closing prices.","description":"Backtest dollar-cost averaging in Bitcoin, Ethereum, Solana and more with real daily prices: total invested, coins bought, average cost and ROI.","card":"Backtest daily, weekly or monthly buys with real price history.","layout":"tool","tool":"dca","section":"tools","icon":"chart","order":3,"alt":"/es/herramientas/calculadora-dca","updated":"2026-12-14"}
+---
+<h2>What dollar-cost averaging is</h2>
+<p>Dollar-cost averaging (DCA) means buying a fixed amount of an asset at regular intervals — say 100 every month — no matter what the price is. When the price is low, the same amount buys more units; when it is high, it buys fewer. Over time your average cost per coin ends up somewhere between the highs and lows of the period.</p>
+<p>The appeal is behavioural as much as mathematical: DCA removes the pressure to pick the "right" moment, and it spreads the risk of investing everything just before a crash. It does not, however, protect you from losses if the price ends the period lower than your average cost.</p>
+<h2>How this backtest works</h2>
+<ul>
+<li><strong>Prices:</strong> the calculator uses real daily closing prices (UTC) from Binance for USDT pairs, with Kraken and CoinGecko as backups. For Bitcoin, the history goes back about five and a half years.</li>
+<li><strong>Schedule:</strong> purchases start on your start date and repeat daily, weekly or on the same day of each month (or the last day, for short months). If an exchange has no price for that exact day, the next available close is used.</li>
+<li><strong>Value:</strong> the end value is the total coins accumulated multiplied by the closing price on your end date.</li>
+<li><strong>Currency:</strong> the amount you enter is converted to US dollars at today's exchange rate and the results are converted back. Historical exchange-rate changes are not modelled, so results in non-USD currencies are an approximation.</li>
+</ul>
+<h2>Limits you should keep in mind</h2>
+<ul>
+<li><strong>No fees or taxes.</strong> Recurring-buy features on apps can charge 1–2% per purchase, which adds up. Use the result as an upper bound.</li>
+<li><strong>Survivorship bias.</strong> Backtesting coins that are still in the top rankings today ignores the many tokens that disappeared. Past winners make DCA look better than it would have been on a random selection.</li>
+<li><strong>Path dependence.</strong> Change the start date by a few months and the result can swing from a large gain to a loss. Try several periods, including ones that start near a market peak.</li>
+<li><strong>Past performance is not a guide to the future.</strong> A backtest describes one path the market took. It is not a forecast.</li>
+</ul>
+<h2>DCA versus investing a lump sum</h2>
+<p>Studies of traditional markets generally find that investing a lump sum immediately has beaten DCA more often than not, simply because markets have tended to rise over long periods and money that waits on the sidelines misses part of that. DCA tends to win when prices fall after you start. With crypto-assets, which can fall 70–80% and stay down for long periods, the sequence of returns matters enormously, so both outcomes are common. The more useful question is usually how much of your savings you can afford to expose to an asset this volatile at all.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Why does the chart show two lines?</summary><p>The dashed line is the cumulative amount you invested; the coloured line is the market value of the coins you had accumulated on each day. When the coloured line is above the dashed line, the position was in profit.</p></details>
+<details><summary>Why can't I pick an earlier start date?</summary><p>Daily price history depends on when the coin started trading on the exchanges we use. If your start date is earlier, the calculator starts on the first available date and tells you so.</p></details>
+<details><summary>Is weekly or monthly better?</summary><p>Over long periods the frequency usually changes the result only slightly. More frequent purchases smooth the average more but can cost more in fees.</p></details>
+</div>

@@ -1,0 +1,53 @@
+---
+{"title": "What Is Ethereum? Smart Contracts and ETH Explained", "h1": "What is Ethereum? Smart contracts and ETH explained", "nav": "What is Ethereum?", "kicker": "Basics", "lead": "A plain-English guide to Ethereum: what smart contracts are, how staking and gas work, why layer 2 networks exist and what to watch out for.", "description": "Learn what Ethereum is: smart contracts, ether (ETH), gas fees, proof-of-stake staking, layer 2 rollups, real uses and the risks, explained in plain English.", "card": "Smart contracts, gas, staking and layer 2s without the jargon.", "layout": "article", "section": "learn", "icon": "ethereum", "order": 2, "alt": "/es/aprender/ethereum", "published": "2026-12-14", "updated": "2026-12-14", "related": ["/learn/defi", "/learn/stablecoins", "/tools/ethereum-gas-tracker"]}
+---
+<div class="tldr"><strong>Key takeaways</strong><ul>
+<li>Ethereum is a blockchain that runs programs called smart contracts.</li>
+<li>Ether (ETH) pays for every transaction ("gas") and secures the network through staking.</li>
+<li>Most everyday activity is moving to cheaper layer 2 networks built on top of Ethereum.</li>
+<li>Smart contracts add new risks: a bug in an application can lose funds even when Ethereum works perfectly.</li>
+</ul></div>
+<h2>A world computer</h2>
+<p>Bitcoin showed that a network of strangers could agree on who owns what without a central authority. Ethereum, proposed by Vitalik Buterin in 2013 and launched in July 2015, generalised the idea: instead of only tracking balances, the network can run any program that developers deploy. Every node executes the same code and agrees on the result, so applications run exactly as written, can't be shut down by a single party and are open to anyone.</p>
+<h2>What smart contracts are</h2>
+<p>A smart contract is a program stored at an address on the blockchain. It can hold funds and follows its code automatically when someone interacts with it. A very simple example is a vending machine: put in the right amount and the product comes out, no shopkeeper needed. Real examples include:</p>
+<ul>
+<li><strong>Tokens:</strong> stablecoins like USDC and thousands of other assets follow the ERC-20 standard on Ethereum.</li>
+<li><strong>Exchanges:</strong> decentralised exchanges let users swap tokens from their own wallets.</li>
+<li><strong>Lending:</strong> protocols match lenders and borrowers with collateral managed by code (see <a href="/learn/defi">DeFi explained</a>).</li>
+<li><strong>Ownership records:</strong> NFTs, tickets, domain names and tokenised funds or bonds.</li>
+</ul>
+<p>Once deployed, a contract's code is usually public and often can't be changed, which gives users certainty but also means bugs can be permanent.</p>
+<h2>Ether and gas</h2>
+<p>Running code on thousands of machines has a cost, measured in <strong>gas</strong>. A simple ETH transfer uses 21,000 gas; a token swap uses many times more. Users pay gas in ETH. Each block has a <strong>base fee</strong>, adjusted automatically by demand and burned, and users can add a <strong>priority fee</strong> as a tip to validators. Because part of every fee is destroyed, ETH's supply can shrink when the network is busy and grow slowly when it is quiet. You can see current prices in our <a href="/tools/ethereum-gas-tracker">gas tracker</a>.</p>
+<h2>Proof of stake and staking</h2>
+<p>On 15 September 2022, Ethereum completed <strong>The Merge</strong>, replacing mining with proof of stake. Validators deposit ETH as collateral (32 ETH for a full validator) and take turns proposing and attesting to blocks. Honest work earns rewards; provably dishonest behaviour, such as signing two conflicting blocks, leads to part of the stake being destroyed. The change reduced Ethereum's energy use by more than 99%.</p>
+<p>People without 32 ETH, or without the skills to run a node, often use <strong>staking services</strong> or <strong>liquid staking</strong> protocols that issue a token representing staked ETH. These are convenient but add the risk of the provider or its smart contracts failing.</p>
+<h2>Layer 2 networks</h2>
+<p>Ethereum's main chain is deliberately conservative: it handles a limited number of transactions per second so that ordinary computers can verify it. To scale, the ecosystem uses <strong>rollups</strong> — separate networks that execute transactions in bulk and post the data and proofs back to Ethereum. Popular examples include Arbitrum, Optimism and Base. Upgrades since 2024 have added cheap dedicated data space for rollups, so transactions on them often cost a cent or less while still inheriting much of Ethereum's security.</p>
+<p>For users, this means choosing the right network matters: the same token can exist on Ethereum and several layer 2s, and sending it to an address on the wrong network can cause delays or losses.</p>
+<h2>Ethereum compared with Bitcoin</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Bitcoin</th><th>Ethereum</th></tr></thead>
+<tbody>
+<tr><td>Main purpose</td><td>Digital money and store of value</td><td>Platform for applications</td></tr>
+<tr><td>Consensus</td><td>Proof of work</td><td>Proof of stake</td></tr>
+<tr><td>Block time</td><td>~10 minutes</td><td>~12 seconds</td></tr>
+<tr><td>Supply</td><td>Capped at 21 million</td><td>No cap; fees partly burned</td></tr>
+<tr><td>Programmability</td><td>Limited by design</td><td>General-purpose smart contracts</td></tr>
+</tbody></table></div>
+<h2>Risks to understand</h2>
+<ul>
+<li><strong>Smart-contract bugs and hacks:</strong> billions of dollars have been lost to exploits of applications built on Ethereum and to cross-chain bridges.</li>
+<li><strong>Phishing and malicious approvals:</strong> signing a transaction on a fake site can give a scammer permission to move your tokens. Read <a href="/learn/crypto-security">our security guide</a>.</li>
+<li><strong>Volatility:</strong> ETH has historically moved more sharply than bitcoin.</li>
+<li><strong>Competition and value capture:</strong> other blockchains compete for users, and the shift to layer 2s changes how much fee revenue reaches the main chain.</li>
+</ul>
+<p>Follow ETH's live price and supply on our <a href="/coins/ethereum">Ethereum price page</a>.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Do I need ETH to use Ethereum applications?</summary><p>Usually yes, to pay gas. Some wallets and applications can sponsor fees or let you pay them in other tokens, but a small ETH balance is the normal requirement.</p></details>
+<details><summary>What is an ERC-20 token?</summary><p>A token that follows Ethereum's standard interface for fungible tokens, so any compatible wallet or exchange can handle it.</p></details>
+<details><summary>Why did my transaction fail but still cost gas?</summary><p>Validators did the computing work even though the contract rejected your action, for example because the price moved beyond your slippage limit.</p></details>
+</div>
+<p class="source-line">Sources: ethereum.org; Ethereum Improvement Proposals 1559 and 4844; Ethereum Foundation blog.</p>
