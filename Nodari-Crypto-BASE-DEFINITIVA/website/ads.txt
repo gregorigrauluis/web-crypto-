@@ -1,3 +1,0 @@
-# Nodari Crypto — ads.txt pendiente de configuración
-# No añadir una línea DIRECT/RESELLER hasta que AdSense facilite el publisher ID real
-# y el sitio haya superado la revisión aplicable. No publicar IDs de ejemplo.
