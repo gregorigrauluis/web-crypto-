@@ -85,7 +85,8 @@ for (const p of pages) {
 
 // ---------- body processing ----------
 const OWNER = cfg.owner || {};
-const HAS_OWNER = Boolean(String(OWNER.name || '').trim() && String(OWNER.address || '').trim());
+const HAS_OWNER = Boolean(String(OWNER.name || '').trim());
+const HAS_ADDRESS = Boolean(String(OWNER.address || '').trim());
 const HAS_TAXID = Boolean(String(OWNER.taxId || '').trim());
 function fillTokens(body, lang = 'en') {
   return body
@@ -95,6 +96,7 @@ function fillTokens(body, lang = 'en') {
     .replace(/\{\{email\}\}/g, esc(cfg.contactEmail))
     .replace(/\{\{owner\.name\}\}/g, esc(OWNER.name))
     .replace(/\{\{owner\.taxId\}\}/g, esc(OWNER.taxId))
+    .replace(/\{\{owner\.address\}\}, /g, HAS_ADDRESS ? esc(OWNER.address) + ', ' : '')
     .replace(/\{\{owner\.address\}\}/g, esc(OWNER.address))
     .replace(/\{\{owner\.country\}\}/g, esc(lang === 'es' ? (OWNER.countryEs || 'España') : (OWNER.country || 'Spain')))
     .replace(/\{\{domain\}\}/g, esc(SITE.replace(/^https?:\/\//, '')))
