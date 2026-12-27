@@ -1,0 +1,42 @@
+---
+{"title": "Conversor cripto: BTC, ETH y 100 monedas a euros y dólares", "h1": "Conversor de criptomonedas", "nav": "Conversor cripto", "lead": "Convierte cualquiera de las 100 mayores criptomonedas a euros, dólares, pesos mexicanos y otras siete divisas —o entre ellas— a precio de mercado en vivo.", "description": "Conversor cripto gratis y en vivo: convierte Bitcoin, Ethereum, Solana, XRP y 100 monedas a EUR, USD, MXN, GBP y más, o de cripto a cripto, en tiempo real.", "card": "Tipos en vivo para 100 monedas y 10 divisas, también de cripto a cripto.", "layout": "tool", "tool": "converter", "section": "tools", "icon": "swap", "order": 1, "alt": "/tools/crypto-converter", "updated": "2026-12-14"}
+---
+<h2>Cómo usar el conversor</h2>
+<ol>
+<li>Escribe la cantidad que quieres convertir. Admite decimales: 0,0025 BTC funciona igual que 1 BTC.</li>
+<li>Elige el origen: cualquiera de los 100 mayores criptoactivos o una divisa.</li>
+<li>Elige el destino. El resultado se actualiza al instante y sigue cambiando con los precios en vivo.</li>
+<li>Usa el botón de intercambio para invertir la dirección, por ejemplo para ver cuánto ETH compras con 500 €.</li>
+</ol>
+<p>La línea bajo el resultado muestra el tipo unitario en ambos sentidos, útil para comparar cotizaciones de distintas plataformas.</p>
+<h2>De dónde salen los tipos</h2>
+<p>Todas las conversiones pasan por el dólar estadounidense. Los precios cripto son los últimos valores de nuestro flujo de mercado —un agregado de cientos de exchanges de CoinGecko, actualizado cada minuto— con los movimientos en vivo de Binance o Coinbase por encima. Las divisas usan tipos de referencia diarios. Así, convertir bitcoin a euros se calcula como:</p>
+<p><code>cantidad × precio de BTC en USD ÷ valor en USD de un euro</code></p>
+<p>Las conversiones entre criptomonedas funcionan igual: 1 ETH en BTC es el precio de ETH en dólares dividido entre el de BTC. Es un tipo cruzado; un exchange con un par directo ETH/BTC puede mostrar una cifra ligeramente distinta en un instante concreto.</p>
+<h2>Por qué tu exchange muestra otro precio</h2>
+<p>El conversor muestra un valor de referencia a precio medio de mercado. Lo que recibes realmente en una plataforma suele ser algo menos, por varios motivos:</p>
+<ul>
+<li><strong>Diferencial (spread):</strong> la distancia entre el mejor precio de compra y el de venta. Es mínimo en bitcoin en grandes exchanges y puede ser de varios puntos en tokens pequeños.</li>
+<li><strong>Comisiones:</strong> de compraventa, de tarjeta y de retirada. Las apps «sin comisiones» suelen cobrar mediante un diferencial más amplio.</li>
+<li><strong>Deslizamiento:</strong> las órdenes grandes consumen varios niveles de precio del libro de órdenes.</li>
+<li><strong>Cambio de divisa:</strong> comprar en euros o pesos en una plataforma que liquida en dólares añade un margen de cambio.</li>
+<li><strong>Tiempo:</strong> el mercado cripto opera 24/7 y unos segundos pueden importar en un mercado rápido.</li>
+</ul>
+<p>Nuestra <a href="/es/herramientas/calculadora-de-ganancias">calculadora de ganancias</a> te permite añadir comisiones de compra y venta para ver cuánto cambian el resultado.</p>
+<h2>Unidades que conviene conocer</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Unidad</th><th>Equivale a</th><th>Se usa para</th></tr></thead>
+<tbody>
+<tr><td>1 satoshi (sat)</td><td>0,00000001 BTC</td><td>Cantidades y comisiones de Bitcoin (sat/vB)</td></tr>
+<tr><td>1 gwei</td><td>0,000000001 ETH</td><td>Precio del gas en Ethereum</td></tr>
+<tr><td>1 wei</td><td>10<sup>−18</sup> ETH</td><td>Contabilidad de contratos inteligentes</td></tr>
+<tr><td>1 lamport</td><td>0,000000001 SOL</td><td>Comisiones de Solana</td></tr>
+<tr><td>1 drop</td><td>0,000001 XRP</td><td>Comisiones del XRP Ledger</td></tr>
+</tbody></table></div>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Cada cuánto se actualizan los tipos?</summary><p>Los precios de referencia se renuevan cada 60 segundos. En las monedas que cotizan en Binance o Coinbase, el precio también se actualiza operación a operación mientras la página está abierta. Los tipos de las divisas son de referencia diaria.</p></details>
+<details><summary>¿Una stablecoin vale siempre exactamente un dólar?</summary><p>No. USDT, USDC y similares buscan cotizar a 1 $ y normalmente se mantienen a una fracción de céntimo, pero han cotizado por debajo en momentos de tensión. El conversor muestra el precio real de mercado, no un 1,00 $ supuesto.</p></details>
+<details><summary>¿Puedo usar este tipo para mi declaración de impuestos?</summary><p>Las autoridades fiscales suelen exigir el precio real de la operación o una fuente concreta. Usa los registros de tu exchange o el criterio de tu administración tributaria; esta herramienta es solo orientativa.</p></details>
+<details><summary>¿Por qué no aparece mi moneda?</summary><p>Ahora mismo admitimos EUR, USD, MXN, GBP, CAD, AUD, CHF, JPY, BRL e INR. Puedes cambiar la moneda de toda la web con el selector de la cabecera.</p></details>
+</div>

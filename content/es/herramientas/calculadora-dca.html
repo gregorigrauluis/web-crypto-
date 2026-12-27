@@ -1,0 +1,28 @@
+---
+{"title": "Calculadora DCA cripto: simula compras con precios reales", "h1": "Calculadora DCA de criptomonedas", "nav": "Calculadora DCA", "lead": "Descubre qué habría rendido invertir una cantidad fija cada día, semana o mes en Bitcoin, Ethereum u otras diez monedas, con precios de cierre diarios reales.", "description": "Simula el DCA en Bitcoin, Ethereum, Solana, XRP y más con precios diarios reales: total invertido, monedas acumuladas, coste medio, valor final y ROI.", "card": "Simula compras diarias, semanales o mensuales con historial real.", "layout": "tool", "tool": "dca", "section": "tools", "icon": "chart", "order": 3, "alt": "/tools/dca-calculator", "updated": "2026-12-14"}
+---
+<h2>Qué es el DCA</h2>
+<p>El DCA (<em>dollar-cost averaging</em>, o promediar el coste) consiste en comprar una cantidad fija de un activo a intervalos regulares —por ejemplo, 100 € al mes— sin importar el precio. Cuando el precio está bajo, la misma cantidad compra más unidades; cuando está alto, menos. Con el tiempo, tu coste medio por moneda queda en algún punto entre los máximos y los mínimos del periodo.</p>
+<p>Su atractivo es tanto psicológico como matemático: elimina la presión de acertar el «momento perfecto» y reparte el riesgo de invertirlo todo justo antes de una caída. Sin embargo, no te protege de pérdidas si el precio termina el periodo por debajo de tu coste medio.</p>
+<h2>Cómo funciona esta simulación</h2>
+<ul>
+<li><strong>Precios:</strong> se usan cierres diarios reales (UTC) de Binance para los pares en USDT, con Kraken y CoinGecko como respaldo. En Bitcoin, el historial abarca unos cinco años y medio.</li>
+<li><strong>Calendario:</strong> las compras empiezan en la fecha de inicio y se repiten cada día, cada semana o el mismo día de cada mes (o el último, en meses más cortos). Si no hay precio para ese día exacto, se usa el siguiente cierre disponible.</li>
+<li><strong>Valor:</strong> el valor final es el total de monedas acumuladas multiplicado por el precio de cierre en la fecha final.</li>
+<li><strong>Moneda:</strong> la cantidad introducida se convierte a dólares al tipo de cambio actual y los resultados se convierten de vuelta. No se modelan los cambios históricos del tipo de cambio, así que los resultados en monedas distintas del dólar son una aproximación.</li>
+</ul>
+<h2>Límites que debes tener en cuenta</h2>
+<ul>
+<li><strong>Sin comisiones ni impuestos.</strong> Las compras periódicas en apps pueden cobrar un 1–2 % por compra, lo que suma. Toma el resultado como un máximo.</li>
+<li><strong>Sesgo de supervivencia.</strong> Simular monedas que hoy siguen en lo más alto ignora los muchos tokens que desaparecieron. Los ganadores del pasado hacen que el DCA parezca mejor de lo que habría sido con una selección al azar.</li>
+<li><strong>Dependencia del camino.</strong> Cambia la fecha de inicio unos meses y el resultado puede pasar de una gran ganancia a una pérdida. Prueba varios periodos, incluidos los que empiezan cerca de un máximo.</li>
+<li><strong>Rentabilidades pasadas no garantizan las futuras.</strong> Una simulación describe un camino del mercado; no es una previsión.</li>
+</ul>
+<h2>DCA frente a invertir de una vez</h2>
+<p>Los estudios sobre mercados tradicionales suelen concluir que invertir todo de una vez ha batido al DCA más a menudo, simplemente porque los mercados han tendido a subir a largo plazo y el dinero que espera se pierde parte de esa subida. El DCA suele ganar cuando los precios caen después de empezar. En cripto, donde los activos pueden caer un 70–80 % y tardar mucho en recuperarse, el orden de las rentabilidades pesa muchísimo, así que ambos resultados son habituales. La pregunta más útil suele ser qué parte de tus ahorros puedes exponer a un activo tan volátil.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Por qué el gráfico muestra dos líneas?</summary><p>La línea discontinua es la cantidad invertida acumulada; la de color es el valor de mercado de las monedas acumuladas cada día. Cuando la de color está por encima, la posición iba en beneficio.</p></details>
+<details><summary>¿Por qué no puedo elegir una fecha anterior?</summary><p>El historial diario depende de cuándo empezó a cotizar la moneda en los exchanges que usamos. Si tu fecha es anterior, la calculadora empieza en el primer día disponible y te lo indica.</p></details>
+<details><summary>¿Es mejor semanal o mensual?</summary><p>A largo plazo, la frecuencia suele cambiar poco el resultado. Comprar más a menudo suaviza más el precio medio, pero puede costar más en comisiones.</p></details>
+</div>

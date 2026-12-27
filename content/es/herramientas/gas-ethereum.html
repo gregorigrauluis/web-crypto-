@@ -1,0 +1,34 @@
+---
+{"title": "Gas de Ethereum hoy: gwei en vivo y coste de transacciones", "h1": "Monitor de gas de Ethereum", "nav": "Gas de Ethereum", "lead": "Precio del gas de Ethereum en vivo en gwei —prioridad baja, media y alta— con el coste estimado de una transferencia, un envío de tokens, un intercambio y una compra de NFT en tu moneda.", "description": "Gas de Ethereum en vivo: tarifa base y de prioridad en gwei y coste estimado de transferencias de ETH, envíos de tokens ERC-20, intercambios y NFT en euros.", "card": "Gwei en vivo y el coste real de las transacciones más comunes.", "layout": "tool", "tool": "gas", "section": "tools", "icon": "fire", "order": 7, "alt": "/tools/ethereum-gas-tracker", "updated": "2026-12-14"}
+---
+<h2>Qué es el gas</h2>
+<p>Cada acción en Ethereum —enviar ETH, transferir un token, hacer un intercambio en un exchange descentralizado— consume recursos de cómputo medidos en <strong>unidades de gas</strong>. Una transferencia simple de ETH usa exactamente 21.000 de gas; un intercambio de tokens puede usar 150.000 o más, porque ejecuta más código. Pagas cada unidad de gas en ETH, y el precio por unidad se expresa en <strong>gwei</strong> (una milmillonésima de ETH).</p>
+<p><code>comisión = gas usado × (tarifa base + tarifa de prioridad)</code></p>
+<h2>Tarifa base y tarifa de prioridad</h2>
+<p>Desde la actualización London (EIP-1559), cada bloque tiene una <strong>tarifa base</strong> fijada por el protocolo. Sube automáticamente cuando los bloques están más de medio llenos y baja cuando lo están menos, hasta un 12,5 % por bloque. La tarifa base se quema, es decir, se retira de la circulación.</p>
+<p>Encima, añades una <strong>tarifa de prioridad</strong> (o «propina») que va al validador que incluye tu transacción. Los valores bajo, medio y alto de esta página son los percentiles 10, 50 y 90 de las propinas pagadas en los últimos 20 bloques, sumados a la tarifa base actual. Se leen directamente de la red Ethereum mediante nodos RPC públicos y se actualizan cada 15 segundos.</p>
+<h2>Consumo típico de gas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Acción</th><th>Gas aproximado</th></tr></thead>
+<tbody>
+<tr><td>Transferencia de ETH</td><td>21.000</td></tr>
+<tr><td>Envío de un token ERC-20 (p. ej., USDC)</td><td>~65.000</td></tr>
+<tr><td>Aprobación de un token</td><td>~46.000</td></tr>
+<tr><td>Intercambio en un exchange descentralizado</td><td>~150.000–200.000</td></tr>
+<tr><td>Venta de un NFT en un marketplace</td><td>~200.000</td></tr>
+</tbody></table></div>
+<p>La tabla de costes de esta página multiplica estos consumos típicos por los precios del gas y de ETH en vivo. La estimación de tu wallet para una transacción concreta es más precisa, porque simula la llamada exacta al contrato.</p>
+<h2>Cómo ahorrar gas</h2>
+<ul>
+<li><strong>Elige el momento.</strong> El gas suele estar más bajo los fines de semana y fuera del horario laboral de EE. UU. y Europa.</li>
+<li><strong>Usa una red de capa 2.</strong> Rollups como Arbitrum, Optimism y Base heredan la seguridad de Ethereum y suelen costar unos céntimos por transacción.</li>
+<li><strong>No pagues propina de más.</strong> Fuera de los momentos de congestión, la prioridad «baja» suele confirmarse en pocos bloques.</li>
+<li><strong>Evita transacciones fallidas.</strong> Una transacción que falla también consume gas. Revisa el deslizamiento y las aprobaciones de tokens.</li>
+</ul>
+<p>¿Nuevo en Ethereum? Empieza por nuestra guía <a href="/es/aprender/ethereum">qué es Ethereum</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Por qué el gas es tan distinto al de hace unos años?</summary><p>Gran parte de la actividad de Ethereum se ha trasladado a redes de capa 2, y actualizaciones como Dencun las abarataron. Por eso el gas de la red principal suele estar muy por debajo de los picos de 2021, aunque sigue disparándose en momentos de mucha actividad.</p></details>
+<details><summary>¿Qué es el límite de gas?</summary><p>Es el gas máximo que permites consumir a una transacción. El gas no usado no se cobra, por eso los wallets lo fijan algo por encima de su estimación.</p></details>
+<details><summary>¿Sirven estas cifras para las capas 2?</summary><p>No. Este monitor muestra solo la red principal de Ethereum. Las capas 2 tienen sus propios mercados de comisiones, mucho más baratos.</p></details>
+</div>

@@ -1,0 +1,32 @@
+---
+{"title": "Comisiones de Bitcoin hoy: sat/vB y coste en euros", "h1": "Estimador de comisiones de Bitcoin", "nav": "Comisiones de Bitcoin", "lead": "Comisiones recomendadas de la red Bitcoin en vivo, en sat/vB, para confirmación rápida, en 30 minutos, en 1 hora o económica, con el coste aproximado de una transacción típica.", "description": "Comisiones de Bitcoin en vivo: sat/vB recomendados, coste de una transacción típica en EUR, USD o MXN, tamaño del mempool y próximo ajuste de dificultad.", "card": "Comisiones recomendadas en sat/vB y coste de una transacción típica.", "layout": "tool", "tool": "btcfees", "section": "tools", "icon": "bitcoin", "order": 6, "alt": "/tools/bitcoin-fees", "updated": "2026-12-14"}
+---
+<h2>Cómo funcionan las comisiones de Bitcoin</h2>
+<p>Los bloques de Bitcoin tienen un espacio limitado. Cuando envías bitcoin, tu transacción espera en el <strong>mempool</strong> —la cola de transacciones sin confirmar— hasta que un minero la incluye en un bloque. Los mineros priorizan las transacciones que más pagan por unidad de espacio, así que la comisión es una puja por ese espacio.</p>
+<p>Las comisiones se miden en <strong>satoshis por byte virtual (sat/vB)</strong>. La comisión total es la tarifa multiplicada por el tamaño de tu transacción:</p>
+<p><code>comisión en sats = tarifa (sat/vB) × tamaño de la transacción (vB)</code></p>
+<p>La cantidad de bitcoin que envías no importa; importa cuántos datos ocupa la transacción. Un pago sencillo desde un wallet SegWit moderno con una entrada y dos salidas ocupa unos <strong>141 vB</strong>, que es el tamaño que usamos para estimar el coste en tu moneda. Una transacción que gasta muchas monedas pequeñas (entradas) puede ser varias veces más grande y costar varias veces más.</p>
+<h2>Qué nivel de comisión elegir</h2>
+<ul>
+<li><strong>Próximo bloque:</strong> para pagos urgentes, como un depósito en un exchange en un mercado rápido.</li>
+<li><strong>~30 minutos y ~1 hora:</strong> un buen equilibrio para la mayoría de pagos.</li>
+<li><strong>Económica:</strong> para transferencias que pueden esperar, como mover monedas a almacenamiento en frío. Con el mempool lleno, las transacciones baratas pueden tardar horas o incluso días.</li>
+</ul>
+<p>Las recomendaciones proceden de mempool.space, que simula los próximos bloques a partir de la cola actual. Son estimaciones: una ráfaga de nuevas transacciones puede subir las comisiones en minutos.</p>
+<h2>Cómo pagar menos</h2>
+<ol>
+<li><strong>Usa un wallet que te deje fijar la comisión</strong> y admita direcciones SegWit o Taproot (empiezan por bc1), más baratas de gastar.</li>
+<li><strong>Envía cuando la red está tranquila.</strong> Los fines de semana y las horas nocturnas en EE. UU. y Europa suelen ser más baratos.</li>
+<li><strong>Consolida monedas pequeñas cuando las comisiones estén bajas</strong> para que tus futuras transacciones tengan menos entradas.</li>
+<li><strong>Agrupa pagos</strong> a varios destinatarios en una sola transacción si tu wallet lo permite.</li>
+<li><strong>Conoce las vías de escape:</strong> Replace-by-Fee (RBF) permite subir la comisión de una transacción atascada y Child-Pays-for-Parent (CPFP) permite que el receptor la acelere.</li>
+</ol>
+<p>Los exchanges suelen cobrar una comisión de retirada fija en lugar de la comisión de red en vivo. Compárala con la estimación de esta página antes de retirar, y consulta nuestra <a href="/es/aprender/wallets">guía de wallets</a> para entender por qué importa custodiar tus propias claves.</p>
+<h2>Estado de la red de un vistazo</h2>
+<p>Bajo las tarjetas de comisiones verás el número de transacciones sin confirmar, el tamaño del mempool, la altura del último bloque y el hashrate estimado de la red. El <strong>ajuste de dificultad</strong> se produce cada 2.016 bloques (unas dos semanas) y recalibra la dificultad de minado para que los bloques sigan llegando aproximadamente cada diez minutos.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Cuál es la comisión mínima?</summary><p>La mayoría de nodos retransmiten transacciones que pagan al menos 1 sat/vB aproximadamente, y algunos aceptan ya tarifas menores. En momentos de mucha actividad, las transacciones muy baratas pueden tardar mucho en confirmarse y salir del mempool.</p></details>
+<details><summary>¿Por qué mi wallet cobró más que esta estimación?</summary><p>Tu transacción puede ocupar más de 141 vB, tu wallet puede añadir un margen de seguridad o las comisiones pueden haber cambiado desde que la enviaste.</p></details>
+<details><summary>¿Y la red Lightning?</summary><p>Los pagos en Lightning se hacen fuera de la cadena y suelen costar una fracción mínima de las comisiones on-chain, pero abrir y cerrar canales requiere transacciones normales en la cadena.</p></details>
+</div>
